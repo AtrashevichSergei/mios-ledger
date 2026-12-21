@@ -238,3 +238,5 @@
 {"ts": "2026-12-20T12:50:00+00:00", "len": 1376, "tip": "24ade2b4c794617710408bdffc76da95766e1c2c233e2c7a53f06668899b1cfa", "ledger": "avwap"}
 {"ts": "2026-12-20T21:54:07+00:00", "len": 4052, "tip": "4d98cebd30e8a2e2c2060966e7b38fcd684ead4e06f71b4ef6ade65724d2ecef"}
 {"ts": "2026-12-20T21:54:07+00:00", "len": 1383, "tip": "c76b71e6311d5bfb8534f7b595233f12b4c62a9eaaa58db0db775aa901a5a82a", "ledger": "avwap"}
+{"ts": "2026-12-21T06:14:48+00:00", "len": 4061, "tip": "e004dd91f36e7243ac917466ab08a6b0e1631c502ef11f737d9d97b4c7bf6b07"}
+{"ts": "2026-12-21T06:14:49+00:00", "len": 1393, "tip": "037efb3682678d70152b2e7b88a968c2bcc0c0faba9665a53763887998c004f1", "ledger": "avwap"}
